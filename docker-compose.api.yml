@@ -1,0 +1,8 @@
+services:
+  money-tracker-api:
+    build: ./backend
+    restart: unless-stopped
+    network_mode: host
+    environment:
+      PORT: 8082
+      DATABASE_URL: ${DATABASE_URL}
